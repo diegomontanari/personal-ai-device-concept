@@ -12,6 +12,28 @@ Pocket is the first device concept: a small personal assistant with a physical b
 
 The goal is not another screen to scroll through. It is an interface to your own knowledge, available when you need it.
 
+<p align="center">
+  <img src="assets/pocket-study-front.png" alt="Early concept render of Pocket, dark screen and orange side button" width="46%">
+  <img src="assets/pocket-study-exploded.png" alt="Early exploded concept render of the screen, circuit board, battery and enclosure" width="46%">
+</p>
+
+<p align="center"><em>Original Studio 01 illustrations from December 2026. Design renders, not photographs of manufactured hardware.</em></p>
+
+### Explore the concept in 3D
+
+The current Studio 02.1 [interactive demo](https://diegomontanari.github.io/personal-ai-device-concept/demo/) introduces five finishes (Titanium, Graphite, Champagne, Clay and Midnight Blue) and an animated exploded view. Select **Vista 3D**, rotate or zoom the model and separate or reassemble the six illustrative layers.
+
+| Proposed layer | What it represents |
+| --- | --- |
+| Glass | Protective front surface |
+| Gasket | Illustrative interface between front and enclosure |
+| Display | Screen for status, review and interaction |
+| Logic board | Space for processing, memory and audio/connectivity electronics |
+| Battery | Reserved space for power; capacity and protection not specified |
+| Enclosure | Shell with a physical button, microphone and speaker positions |
+
+These are conceptual roles, not a component selection, fabrication schematic or validated bill of materials. The first render groups several front layers together; the interactive study explores them individually. Dimensions, electronics, thermal behaviour and safety remain to be tested.
+
 [Try the interactive concept](https://diegomontanari.github.io/personal-ai-device-concept/demo/) online, or download this repository and open [demo/index.html](demo/index.html) in your browser. The demo is self-contained and offline. You can simulate capturing a thought, edit and export a Markdown note, explore the device in 3D and switch between five finishes.
 
 **This is a design study, not a working hardware product.** The recording, transcription, storage and firmware are simulated. No actual microphone, local AI model, cloud account or personal knowledge base is connected. The 3D model is illustrative, not a CAD file or manufacturing design.
