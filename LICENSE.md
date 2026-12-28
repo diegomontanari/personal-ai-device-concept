@@ -12,7 +12,7 @@ Required Notice: Copyright (c) 2026 Diego Montanari.
 ## Documentation and explanatory text
 SPDX-License-Identifier: CC-BY-NC-4.0
 
-The original explanatory text in `README.md`, `CONTRIBUTING.md`, `docs/` and the browser demo is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en). Credit Diego Montanari and link to this repository when required by the license. Commercial use requires separate permission.
+The original concept illustrations in `assets/` (excluding brand identifiers) and explanatory text in `README.md`, `CONTRIBUTING.md`, `docs/` and the browser demo is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en). Credit Diego Montanari and link to this repository when required by the license. Commercial use requires separate permission.
 
 ## Names and visual identity
 
